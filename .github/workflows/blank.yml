@@ -16,6 +16,10 @@ jobs:
     - name: Set up JDK 17
       uses: actions/setup-java@v4
       with:
+
+          - name: Generate Gradle Wrapper
+      run: ./gradlew wrapper
+      
         java-version: '17'
         distribution: 'temurin'
 
