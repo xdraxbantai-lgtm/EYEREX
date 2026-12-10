@@ -19,8 +19,7 @@ jobs:
         java-version: '17'
         distribution: 'temurin'
 
-    - - name: Build with Gradle
-  uses: gradle/gradle-build-action@v3
-  with:
-
- arguments: assembleDebug
+    - name: Build with Gradle
+      uses: gradle/gradle-build-action@v3
+      with:
+        arguments: assembleDebug
