@@ -1,9 +1,9 @@
 name: Android Build
 
 on:
-  push:
+   push:
     branches: [ "main" ]
-  pull_request:
+    pull_request:
     branches: [ "main" ]
 
 jobs:
@@ -22,4 +22,5 @@ jobs:
     - name: Build with Gradle
       uses: gradle/gradle-build-action@v3
       with:
+        gradle-version: '8.5'
         arguments: assembleDebug
