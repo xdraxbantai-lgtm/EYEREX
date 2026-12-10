@@ -1,9 +1,9 @@
 name: Android Build
 
 on:
-   push:
+  push:
     branches: [ "main" ]
-    pull_request:
+  pull_request:
     branches: [ "main" ]
 
 jobs:
@@ -24,3 +24,9 @@ jobs:
       with:
         gradle-version: '8.5'
         arguments: assembleDebug
+
+    - name: Upload APK
+      uses: actions/upload-artifact@v4
+      with:
+        name: app-debug
+        path: app/build/outputs/apk/debug/app-debug.apk
